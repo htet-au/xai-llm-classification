@@ -1,0 +1,46 @@
+src/1_inference.py
+src/2_mlflow-llm-performance.py
+*.drawio*
+inspect.py
+artifacts/*.npy
+artifacts/*.pkl
+artifacts/*.npz
+artifacts/*/*.npy
+artifacts/*/*.pkl
+artifacts/*/*.npz
+
+
+data/*
+*/__marimo__/
+nb/
+outputs/
+main.py
+.python-version
+*.duckdb
+models/*
+
+
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+.*.bkp
+# MLFlow
+mlartifacts/
+mlflow.db
+
+
+models/
+outputs/*
+src/*test*.py
+
+mlflow.db*
+marimo/
